@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Mother's Day</title>
+    <link rel="stylesheet" href="src/styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- The Floral Background Layer -->
+    <div class="floral-overlay"></div>
+
+    <div id="main-container">
+        <!-- Message Section -->
+        <div id="text-wrapper">
+            <div id="content-bundle">
+                <p id="message-text" class="handwritten">Click to start...</p>
+                <div id="side-image-container" class="hidden">
+                    <img id="side-image" src="" alt="Special Memory">
+                </div>
+            </div>
+        </div>
+
+        <!-- Hanging Gallery Section -->
+        <div id="gallery" class="hidden">
+            <div class="light-wire-container">
+                <!-- This SVG creates the "curled" and "weighted" wire look -->
+                <svg class="wire-svg" viewBox="0 0 1000 200">
+                    <path d="M0,50 C250,50 250,150 500,150 C750,150 750,50 1000,50" />
+                </svg>
+                
+                <div class="hanging-photos">
+                    <!-- Photo 1 -->
+                    <div class="photo-card p1">
+                        <div class="string"></div>
+                        <img src="assets/images/mom1.jpeg">
+                    </div>
+                    <!-- Photo 2 -->
+                    <div class="photo-card p2">
+                        <div class="string"></div>
+                        <img src="assets/images/mom2.jpeg">
+                    </div>
+                    <!-- Photo 3 -->
+                    <div class="photo-card p3">
+                        <div class="string"></div>
+                        <img src="assets/images/mom3.jpeg">
+                    </div>
+                </div>
+            </div>
+            <h1 class="final-wish">Happy Mother's Day to you all</h1>
+        </div>
+    </div>
+
+    <script src="src/js/main.js"></script>
+</body>
+</html>
